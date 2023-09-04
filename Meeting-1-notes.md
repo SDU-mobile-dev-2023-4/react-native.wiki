@@ -1,12 +1,20 @@
-GitHub with Issues and Pull Requests will be used for version control and managing asynchronous work.
-We will also use GitHub projects for creating an overview of the work.
-Figma will be used for designing.
 We have discussed the use of useContext, useEffect og useState.
-We've spoken about the project structure.
 
+We've spoken about the project structure.
 
 Meetings will happen every Thursday between 12:00-16:00
 
+## Technology choices
+- GitHub for version control and managing asynchronous work.
+- GitHub Issues for managing what work needs to be done
+- GitHub Pull Requests for code reviews
+- GitHub Projects for creating an overview of the work.
+- GitHub Wiki for documentation
+- Figma for designing UX/UI.
+- Expo for easy manual testing
+- React Native
+- TypeScript
+- Discord for communication
 
 ## working on the project
 Make small commits.
