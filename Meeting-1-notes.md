@@ -22,11 +22,11 @@ Make small issues.
 When starting work on an issue, a branch should be created for it. Let GitHub manage the name of it. (go to the issue and click create branch)
 
 ## Issue/feature workflow
-Create issue
-Create branch
-Solve issue on the branch
-Create PR to master
-Merge PR to master and delete branch
+- Create issue
+- Create branch
+- Solve issue on the branch
+- Create PR to master
+- Merge PR to master and delete branch
 
 ## Assigned roles
 Project manager:
