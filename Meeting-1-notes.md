@@ -1,3 +1,5 @@
+Meeting on 07/09/2023
+
 We have discussed the use of useContext, useEffect og useState.
 
 We've spoken about the project structure.
